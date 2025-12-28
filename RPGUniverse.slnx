@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RPGUniverse.Common/RPGUniverse.Common.csproj" />
+  <Project Path="RPGUniverse.Console/RPGUniverse.Console.csproj" />
+</Solution>
